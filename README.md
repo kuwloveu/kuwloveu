@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/kuwloveu">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=%24+whoami;Backend+developer+(Django+%2F+DRF);Learning+network+security+%F0%9F%9B%A1%EF%B8%8F;nmap+-sV+--script+vuln+future.kz" alt="typing"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00FF9C&center=true&vCenter=true&width=600&lines=%24+whoami;Red+team+%2B+Blue+team+learner;Network+security+%F0%9F%9B%A1%EF%B8%8F;nmap+-sV+--script+vuln+future.kz" alt="typing"/>
   </a>
 </p>
 
@@ -22,37 +22,51 @@
 ```yaml
 name:       Ramazan Khassanov
 study:      Information Systems, KBTU (SITE), 3rd year
-focus:      Backend development + Cybersecurity
+focus:      Cybersecurity & network security
 goal:       Cybersecurity specialist
 languages:  [Kazakh, Russian, English]
 off_screen: [Kyokushin karate, boxing, guitar & vocals]
 ```
 
 - 🔐 Building hands-on skills in **network scanning, packet analysis and wireless security**
-- 🐍 Writing backends with **Django & Django REST Framework**
 - 🌐 Studying **Cisco networking**: OSI, IPv4, SSH, securing network devices
 - 🧪 Running my own lab on **Parrot OS** to practice what I learn
 
 ---
 
-### `> ls ./stack`
+### `> ls ./base`
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,java,angular,ts,js,html,css&theme=dark" alt="dev stack"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,git,github,linux,bash,docker,vscode&theme=dark" alt="tools"/>
+  <img src="https://skillicons.dev/icons?i=linux,bash,python,git,github,vscode&theme=dark" alt="base"/>
 </p>
 
-### `> ls ./security-toolkit`
+### `> ls ./offensive` 🗡️
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Nmap-0d1117?style=for-the-badge&logo=gnubash&logoColor=00ff9c"/>
-  <img src="https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=00ff9c"/>
-  <img src="https://img.shields.io/badge/Nessus-0d1117?style=for-the-badge&logo=tenable&logoColor=00ff9c"/>
-  <img src="https://img.shields.io/badge/Hashcat-0d1117?style=for-the-badge&logo=hackthebox&logoColor=00ff9c"/>
-  <img src="https://img.shields.io/badge/Aircrack--ng-0d1117?style=for-the-badge&logo=wifi&logoColor=00ff9c"/>
-  <img src="https://img.shields.io/badge/Parrot_OS-0d1117?style=for-the-badge&logo=parrotsecurity&logoColor=00ff9c"/>
-  <img src="https://img.shields.io/badge/Cisco-0d1117?style=for-the-badge&logo=cisco&logoColor=00ff9c"/>
+  <img src="https://img.shields.io/badge/Nmap-0d1117?style=for-the-badge&logo=gnubash&logoColor=ff3c3c"/>
+  <img src="https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=ff3c3c"/>
+  <img src="https://img.shields.io/badge/Hashcat-0d1117?style=for-the-badge&logo=hackthebox&logoColor=ff3c3c"/>
+  <img src="https://img.shields.io/badge/Aircrack--ng-0d1117?style=for-the-badge&logo=wifi&logoColor=ff3c3c"/>
+  <img src="https://img.shields.io/badge/Parrot_OS-0d1117?style=for-the-badge&logo=parrotsecurity&logoColor=ff3c3c"/>
+  <img src="https://img.shields.io/badge/Metasploit-0d1117?style=for-the-badge&logo=metasploit&logoColor=ff3c3c"/>
+  <img src="https://img.shields.io/badge/Burp_Suite-0d1117?style=for-the-badge&logo=burpsuite&logoColor=ff3c3c"/>
+  <img src="https://img.shields.io/badge/John_the_Ripper-0d1117?style=for-the-badge&logo=hackthebox&logoColor=ff3c3c"/>
+  <img src="https://img.shields.io/badge/Hydra-0d1117?style=for-the-badge&logo=gnubash&logoColor=ff3c3c"/>
+  <img src="https://img.shields.io/badge/sqlmap-0d1117?style=for-the-badge&logo=sqlite&logoColor=ff3c3c"/>
+</p>
+
+### `> ls ./defensive` 🛡️
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Nessus-0d1117?style=for-the-badge&logo=tenable&logoColor=3ca0ff"/>
+  <img src="https://img.shields.io/badge/Cisco_IOS_Hardening-0d1117?style=for-the-badge&logo=cisco&logoColor=3ca0ff"/>
+  <img src="https://img.shields.io/badge/SSH-0d1117?style=for-the-badge&logo=openssh&logoColor=3ca0ff"/>
+  <img src="https://img.shields.io/badge/JCrypTool-0d1117?style=for-the-badge&logo=letsencrypt&logoColor=3ca0ff"/>
+  <img src="https://img.shields.io/badge/pfSense-0d1117?style=for-the-badge&logo=pfsense&logoColor=3ca0ff"/>
+  <img src="https://img.shields.io/badge/Wazuh-0d1117?style=for-the-badge&logo=wazuh&logoColor=3ca0ff"/>
+  <img src="https://img.shields.io/badge/Snort-0d1117?style=for-the-badge&logo=snort&logoColor=3ca0ff"/>
+  <img src="https://img.shields.io/badge/Splunk-0d1117?style=for-the-badge&logo=splunk&logoColor=3ca0ff"/>
+  <img src="https://img.shields.io/badge/OpenVPN-0d1117?style=for-the-badge&logo=openvpn&logoColor=3ca0ff"/>
 </p>
 
 ---
